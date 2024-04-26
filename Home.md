@@ -16,6 +16,6 @@ here, you are able to see how a user is able to "check out" of our website and b
 screenshots of:
 * before and after screenshots of any forms used to collect user information
 * before and after of the content in the orders collection.
-[]
+[[CheckOut Demo](https://youtu.be/F1kbeFeUcnE)]
 
 
