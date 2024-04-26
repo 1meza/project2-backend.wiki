@@ -5,17 +5,17 @@ https://csweb01.csueastbay.edu/~rc3325/group_project_2/home.html
 
 # Demo: create an account:
 The video below shows how a user can create an account and start shopping through our collection of items in our shop
-[LINK]
+[[AccountDemo](https://www.youtube.com/watch?v=wNlG_xv_myg&ab_channel=antioni)]
 
 # Demo: Shopping cart 
 The video below shows a user adding items to his/her shopping cart:
-[LINK]
+[[ShoppingDemo](https://www.youtube.com/watch?v=FbwIXFmOfek&ab_channel=antioni)]
 
 # Demo: checkout:
 here, you are able to see how a user is able to "check out" of our website and buy some merchandise:
 screenshots of:
 * before and after screenshots of any forms used to collect user information
 * before and after of the content in the orders collection.
-
+[]
 
 
